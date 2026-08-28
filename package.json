@@ -1,0 +1,26 @@
+{
+  "type": "module",
+  "name": "rivety",
+  "version": "0.1.0",
+  "description": "research for everyone",
+  "main": "index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "npm run build && concurrently --kill-others --names runtime,api \"node --env-file=.env dist/runtime.js\" \"node --env-file=.env dist/index.js\""
+  },
+  "author": "viveknathani",
+  "license": "MIT",
+  "dependencies": {
+    "@ai-sdk/openai": "^4.0.50",
+    "@types/express": "^5.0.6",
+    "@types/node": "^26.4.0",
+    "ai": "^7.0.83",
+    "express": "^5.2.1",
+    "rivetkit": "^2.3.10",
+    "typescript": "^7.0.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "concurrently": "^10.0.5"
+  }
+}
